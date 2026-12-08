@@ -16,4 +16,4 @@ git_src -b "v$version_orig" "https://github.com/containerd/containerd"
 
 apply_patches
 
-add_sbom "$dir/src" "" "containerd" ""
+add_sbom "$dir/src" "" "containerd" "$version_orig" "application"
