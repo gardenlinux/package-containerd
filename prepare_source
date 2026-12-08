@@ -17,3 +17,5 @@ rm -fR "$DEBIAN_SRC"
 git_src -b "v$version_orig" https://github.com/containerd/containerd
 
 apply_patches
+
+add_sbom "$dir/src" "" "containerd" "$version" "application"
